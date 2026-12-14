@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rubén López · Desarrollador web</title>
+<meta name="description" content="Rubén López, desarrollador web freelance en Madrid. Freelance web developer in Madrid, Spain. Proyectos, experiencia y contacto / Projects, experience and contact.">
+<meta property="og:title" content="Rubén López · Web developer">
+<meta property="og:description" content="Freelance web developer in Madrid · Desarrollador web freelance en Madrid. Projects and contact.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b5d4b'/><text x='16' y='22' font-family='Georgia' font-size='16' fill='white' text-anchor='middle'>RL</text></svg>">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ruben3242.github.io/">
+<style>
+  :root {
+    --bg: #f6f4ef; --fg: #1c1b19; --muted: #5f5b53; --line: #d9d4c8; --card: #fffdf8; --accent: #0b5d4b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #131412; --fg: #ecebe6; --muted: #a3a097; --line: #2e302c; --card: #1b1d1a; --accent: #6fd3b8; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  /* idioma: se oculta el que no coincide con <html lang> */
+  html[lang="es"] [lang="en"], html[lang="en"] [lang="es"] { display: none; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header.top { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+  header.top nav a { margin-right: 18px; color: var(--muted); text-decoration: none; font-size: 15px; }
+  header.top nav a:hover { color: var(--fg); }
+  button.lang {
+    font: inherit; font-size: 14px; padding: 6px 12px; cursor: pointer;
+    background: none; color: var(--fg); border: 1px solid var(--line); border-radius: 999px;
+  }
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .hero { padding: 72px 0 56px; border-bottom: 1px solid var(--line); }
+  .hero p.kicker { font-family: ui-monospace, Consolas, monospace; font-size: 14px; color: var(--accent); margin: 0 0 12px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: clamp(40px, 8vw, 68px); line-height: 1.05; margin: 0 0 20px; letter-spacing: -0.02em; }
+  .hero p.lead { font-size: 20px; color: var(--muted); max-width: 40em; margin: 0 0 28px; }
+  .cta a {
+    display: inline-block; margin: 0 10px 10px 0; padding: 10px 18px; border-radius: 6px;
+    text-decoration: none; border: 1px solid var(--accent);
+  }
+  .cta a.primary { background: var(--accent); color: var(--bg); }
+  section { padding: 56px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-family: ui-monospace, Consolas, monospace; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin: 0 0 28px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  article { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 22px; }
+  article h3 { margin: 0 0 6px; font-size: 19px; }
+  article p { margin: 0 0 12px; color: var(--muted); font-size: 16px; }
+  .tags { font-family: ui-monospace, Consolas, monospace; font-size: 13px; color: var(--muted); margin: 0 0 12px; }
+  .badge { font-family: ui-monospace, Consolas, monospace; font-size: 12px; border: 1px solid var(--line); border-radius: 999px; padding: 2px 8px; color: var(--muted); margin-left: 6px; white-space: nowrap; }
+  dl { margin: 0; }
+  dt { font-weight: 600; margin-top: 20px; }
+  dt:first-child { margin-top: 0; }
+  dd { margin: 4px 0 0; color: var(--muted); }
+  .stack { color: var(--muted); }
+  .stack strong { color: var(--fg); font-weight: 600; }
+  footer { padding: 32px 0 48px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <nav>
+    <a href="#proyectos"><span lang="es">Proyectos</span><span lang="en">Projects</span></a>
+    <a href="#experiencia"><span lang="es">Experiencia</span><span lang="en">Experience</span></a>
+    <a href="#contacto"><span lang="es">Contacto</span><span lang="en">Contact</span></a>
+  </nav>
+  <button class="lang" id="lang" type="button" aria-label="Switch to English">EN</button>
+</header>
+
+<main>
+<div class="hero">
+  <p class="kicker">Madrid, <span lang="es">España</span><span lang="en">Spain</span></p>
+  <h1>Rubén López</h1>
+  <p class="lead" lang="es">Desarrollador web freelance y estudiante de Ingeniería Informática. Hago webs rápidas para negocios y construyo mis propios productos, sobre todo donde se cruzan la web y los mercados financieros.</p>
+  <p class="lead" lang="en">Freelance web developer and Computer Engineering student. I build fast websites for businesses and my own products, mostly where the web meets financial markets.</p>
+  <p class="cta">
+    <a class="primary" href="mailto:rubenlopezo.dev@gmail.com"><span lang="es">Escríbeme</span><span lang="en">Email me</span></a>
+    <a href="https://github.com/Ruben3242">GitHub</a>
+    <a href="https://www.linkedin.com/in/ruben-lopez-desarrollador-multiplataforma/">LinkedIn</a>
+  </p>
+</div>
+
+<section id="proyectos">
+  <h2><span lang="es">Proyectos</span><span lang="en">Projects</span></h2>
+  <div class="grid">
+
+    <article>
+      <h3>EconoGuía</h3>
+      <p class="tags">Astro · MDX · TypeScript · Cloudflare Pages</p>
+      <p lang="es">Web de divulgación financiera con blog y calculadoras. Diseño, contenido, SEO y despliegue continuo hechos por mí.</p>
+      <p lang="en">Personal-finance site with a blog and calculators. I handle design, content, SEO and continuous deployment.</p>
+      <a href="https://econoguia.es">econoguia.es</a>
+    </article>
+
+    <article>
+      <h3>Transcriptor B8 · ONCE</h3>
+      <p class="tags">Next.js · TypeScript · Android</p>
+      <p lang="es">Proyecto de hackathon: convierte un diagrama de ajedrez en braille, audio en español y un tablero navegable con teclado o lector de pantalla.</p>
+      <p lang="en">Hackathon project: turns a chess diagram into braille, Spanish audio and a board you can navigate with a keyboard or screen reader.</p>
+      <a href="https://github.com/Ruben3242/hackathonOnce"><span lang="es">Ver código</span><span lang="en">View code</span></a>
+    </article>
+
+    <article>
+      <h3><span lang="es">Trading cuantitativo</span><span lang="en">Quantitative trading</span><span class="badge"><span lang="es">privado</span><span lang="en">private</span></span></h3>
+      <p class="tags">Python · Streamlit</p>
+      <p lang="es">Sistemas de análisis y backtesting de mercados: validación fuera de muestra, costes realistas y paneles de seguimiento.</p>
+      <p lang="en">Market analysis and backtesting systems: out-of-sample validation, realistic costs and monitoring dashboards.</p>
+    </article>
+
+    <article>
+      <h3><span lang="es">Juego propio</span><span lang="en">Own game</span><span class="badge"><span lang="es">en desarrollo</span><span lang="en">in progress</span></span></h3>
+      <p class="tags">Unreal Engine</p>
+      <p lang="es">Desarrollo de un videojuego propio en Unreal Engine.</p>
+      <p lang="en">Building my own video game in Unreal Engine.</p>
+    </article>
+
+    <article>
+      <h3><span lang="es">Motor 3D con agentes de IA</span><span lang="en">3D engine with AI agents</span><span class="badge"><span lang="es">coautor</span><span lang="en">co-author</span></span></h3>
+      <p class="tags">C# · .NET · OpenGL</p>
+      <p lang="es">Codesarrollo un prototipo de motor de juego para Windows donde agentes de IA especializados ayudan a construir escenas 3D.</p>
+      <p lang="en">I co-develop a Windows game-engine prototype where specialist AI agents help build 3D scenes.</p>
+    </article>
+
+    <article>
+      <h3>Homelab</h3>
+      <p class="tags">Linux · Cloudflare Tunnel · <span lang="es">autoalojamiento</span><span lang="en">self-hosting</span></p>
+      <p lang="es">Servidor propio en un mini PC para alojar y probar mis proyectos.</p>
+      <p lang="en">My own mini-PC server for hosting and testing my projects.</p>
+    </article>
+
+  </div>
+</section>
+
+<section id="experiencia">
+  <h2><span lang="es">Experiencia</span><span lang="en">Experience</span></h2>
+  <dl>
+    <dt><span lang="es">Desarrollador web freelance</span><span lang="en">Freelance web developer</span></dt>
+    <dd lang="es">Webs para negocios locales: diseño, desarrollo, SEO y puesta en producción.</dd>
+    <dd lang="en">Websites for local businesses: design, development, SEO and launch.</dd>
+
+    <dt><span lang="es">Desarrollo con Adobe Experience Manager</span><span lang="en">Adobe Experience Manager development</span></dt>
+    <dd lang="es">Experiencia en entorno enterprise trabajando con AEM.</dd>
+    <dd lang="en">Enterprise experience working with AEM.</dd>
+
+    <dt><span lang="es">Formación</span><span lang="en">Education</span></dt>
+    <dd lang="es">Ingeniería Informática (en curso).</dd>
+    <dd lang="en">Computer Engineering degree (in progress).</dd>
+    <dd lang="es">Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) · iGroup Arturo Soria, Madrid.</dd>
+    <dd lang="en">Higher Technician in Cross-Platform Application Development (DAM) · iGroup Arturo Soria, Madrid.</dd>
+
+    <dt><span lang="es">Certificaciones</span><span lang="en">Certifications</span></dt>
+    <dd>Cisco · CyberOps Associate · Introduction to Cybersecurity · IoT Security</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Stack</h2>
+  <p class="stack"><strong>Frontend</strong> · HTML, CSS, JavaScript, TypeScript, React, Next.js, Astro</p>
+  <p class="stack"><strong>Backend</strong> · Java, Spring, Node.js, Python, C#, MySQL</p>
+  <p class="stack"><strong><span lang="es">Otros</span><span lang="en">Other</span></strong> · AEM, Cloudflare, Git, Linux, Unreal Engine, Scrum</p>
+</section>
+
+<section id="contacto">
+  <h2><span lang="es">Contacto</span><span lang="en">Contact</span></h2>
+  <p lang="es">¿Tienes un proyecto o una oferta? Escríbeme a <a href="mailto:rubenlopezo.dev@gmail.com">rubenlopezo.dev@gmail.com</a> o por <a href="https://www.linkedin.com/in/ruben-lopez-desarrollador-multiplataforma/">LinkedIn</a>.</p>
+  <p lang="en">Have a project or an offer? Email me at <a href="mailto:rubenlopezo.dev@gmail.com">rubenlopezo.dev@gmail.com</a> or reach me on <a href="https://www.linkedin.com/in/ruben-lopez-desarrollador-multiplataforma/">LinkedIn</a>.</p>
+</section>
+</main>
+
+<footer>© Rubén López</footer>
+</div>
+
+<script>
+  var btn = document.getElementById('lang'), root = document.documentElement;
+  function setLang(l) {
+    root.lang = l;
+    btn.textContent = l === 'es' ? 'EN' : 'ES';
+    btn.setAttribute('aria-label', l === 'es' ? 'Switch to English' : 'Cambiar a español');
+    document.title = l === 'es' ? 'Rubén López · Desarrollador web' : 'Rubén López · Web developer';
+    try { localStorage.setItem('lang', l); } catch (e) {}
+  }
+  var saved = null;
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  setLang(saved || (navigator.language.slice(0, 2) === 'es' ? 'es' : 'en'));
+  btn.onclick = function () { setLang(root.lang === 'es' ? 'en' : 'es'); };
+</script>
+</body>
+</html>
